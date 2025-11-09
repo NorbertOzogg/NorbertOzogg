@@ -19,5 +19,4 @@ Jeżeli chcesz się ze mną skontaktować:
 
 ---
 
-*Ten README jest punktem wyjścia – możesz go rozszerzać o linki do projektów, zrzuty ekranów, GIFy z symulacji lub modele 3D.*
 
